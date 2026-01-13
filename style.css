@@ -1,0 +1,200 @@
+/* =========================
+   RESET & BASE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6f8;
+    color: #09003a;
+}
+
+.emb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem ;
+    box-shadow: rgb(138, 136, 136) 0px 4px 12px;
+    padding: 2rem;
+    border-radius: 1rem;
+    margin: 3rem 3rem ;
+
+
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    background-color: #0f2a44;
+    color: #ffffff;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.header h2 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+.conteudo {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+/* =========================
+   CARD DO PRODUTO
+========================= */
+
+.produto {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 1rem;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.conteudo h3 {
+    margin-top: 0.5rem;
+    font-size: 1.3rem;
+    color: #0f2a44;
+}
+.conteudo h4 {
+    margin-top: 0.3rem;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.conteudo h5 {
+    margin-top: 0.5rem;
+    font-size: 0.7rem;
+    color: #333;
+}
+
+.carrossel {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+/* trilho que se move */
+.carrossel-imagens {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.4s ease;
+}
+
+/* CADA IMAGEM ocupa 100% do carrossel */
+.carrossel-imagens img {
+    width: 100%;
+    min-width: 100%;
+    height: 100%;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+
+
+/* Botões ficam fixos por cima */
+.carrossel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    border: none;
+    background-color: rgba(133, 133, 133, 0.6);
+    color: #fff;
+    font-size: 1.5rem;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.carrossel-btn.prev {
+    left: 8px;
+}
+
+.carrossel-btn.next {
+    right: 8px;
+}
+
+
+/* =========================
+   INFO DO PRODUTO
+========================= */
+
+.produto-info {
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+.marca {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #0f2a44;
+}
+
+.modelo {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+footer {
+    background-color: #0f2a44;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 1.6rem;
+    }
+
+    .header h2 {
+        font-size: 1rem;
+    }
+
+    .carrossel {
+        height: 180px;
+    }
+}
+
